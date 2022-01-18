@@ -24,4 +24,3 @@
 ## Live chat/texting 
 * Message the person doing the task you requested in live time
 
-
