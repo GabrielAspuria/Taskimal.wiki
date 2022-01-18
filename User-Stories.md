@@ -9,15 +9,15 @@
 ### Delete Tasks
 * A logged in user may delete a task that they no longer would like to offer
 
-# Requests
-### Create Requests
-* A logged in user may go to a task and request it to be done on a certain day and time
-### View Requests
-* A logged in user may go to their profile and see tasks they have scheduled
-### Update Requests
-* A logged in user may update their tasks scheduled ONLY if it is not within 24 hours.
-### Cancel Requests
-* A logged in user may cancel a task they requested ONLY if it is not within 24 hours. Cancellation fee will be charged if cancellation is within 24 hours of scheduled date/time.
+# Appointments
+### Book Appointment
+* A logged in user may go to a task and book it to be done on a certain day and time
+### View Appointments
+* A logged in user may go to their appointments page and see tasks they have scheduled
+### Update Appointments
+* A logged in user may update tasks they scheduled ONLY if it is NOT within 24 hours.
+### Cancel Appointments
+* A logged in user may cancel tasks they scheduled ONLY if it is NOT within 24 hours. Cancellation fee will be charged if cancellation is within 24 hours of scheduled date/time.
 
 # Ratings/Comments
 ### Create ratings/comments
