@@ -3,8 +3,8 @@
   * View their tasks
   * Update what the task offers/the price they charge 
   * Delete the task
-  * Any user can view what tasks are available and see what a specific user offers but will be prompted to log in if they try to book an appointment for 
-  a task
+* Any user can view what tasks are available and see what a specific user offers but will be prompted to log in if they try to book an appointment for 
+a task
 
 # 2. Appointments
 * Logged in users can make an appointment for a task for a specific date/time
@@ -24,4 +24,3 @@
 # BONUS FEATURES:
 ## Live chat/texting 
 * Message the person doing the task you requested in live time
-
