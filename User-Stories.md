@@ -1,1 +1,33 @@
-user
+# Tasks
+### View Tasks
+* Any user can view tasks created by users
+* A logged in user may view the tasks they offer on their profile page
+### Create Tasks
+* A logged in user can create a task for people to request
+### Update Tasks
+* A logged in user can update the cost and description of a task they are offering
+### Delete Tasks
+* A logged in user may delete a task that they no longer would like to offer
+
+# Requests
+### Create Requests
+* A logged in user may go to a task and request it to be done on a certain day and time
+### View Requests
+* A logged in user may go to their profile and see tasks they have scheduled
+### Update Requests
+* A logged in user may update their tasks scheduled ONLY if it is not within 24 hours.
+### Cancel Requests
+* A logged in user may cancel a task they requested ONLY if it is not within 24 hours. Cancellation fee will be charged if cancellation is within 24 hours of scheduled date/time.
+
+# Ratings/Comments
+### Create ratings/comments
+* A logged in user may leave a rating/comment on a user's profile page
+### View ratings/comments
+* Any user may view a user's page and see all the ratings and comments they have
+### Edit ratings/comments
+* A logged in user may edit a rating/comment they made on a user's profile
+### Delete ratings/comments
+* A logged in user may delete a rating/comment they made on a user's profile
+
+# Search 
+* Any user may search for a certain task and/or user
