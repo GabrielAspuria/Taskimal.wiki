@@ -5,11 +5,11 @@
   * Delete the task
 * Any user can view what tasks are available and see what a specific user offers but will be prompted to log in if they try to request
 
-# 2. Request
-* Logged in users can request a task for a specific date/time
-  * View their requests and what date/time they start/end
-  * Can update the date if the task today's date isn't the date the request was made
-  * Can cancel the request
+# 2. Appointments
+* Logged in users can make an appointment for a task for a specific date/time
+  * View their appointments and what date/time they start/end
+  * Can update the date if the task today's date isn't the date the appointment was made
+  * Can cancel the appointment
 
 # 3. Rating/Comments on a user
 * Logged in users may leave a rating/comment on a user's profile for their experience with them
