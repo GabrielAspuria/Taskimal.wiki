@@ -3,3 +3,25 @@
   * View their tasks
   * Update what the task offers/the price they charge 
   * Delete the task
+* Any user can view what tasks are available and see what a specific user offers but will be prompted to log in if they try to request
+
+# 2. Request
+* Logged in users can request a task for a specific date/time
+  * View their requests and what date/time they start/end
+  * Can update the date if the task today's date isn't the date the request was made
+  * Can cancel the request
+
+# 3. Rating/Comments on a user
+* Logged in users may leave a rating/comment on a user's profile for their experience with them
+  * User may update their own rating/comment
+  * User may delete their rating/comment
+
+# 4. Search feature
+* Any user can search for a task they would like done
+* Any user can search a user and see their profile/tasks they offer
+
+# BONUS FEATURES:
+## Live chat/texting 
+* Message the person doing the task you requested in live time
+
+
