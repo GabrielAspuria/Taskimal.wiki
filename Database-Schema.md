@@ -9,10 +9,10 @@
 | firstName      | string        | not null              |
 | lastName       | string        | not null              |
 | email          | string        | not null, unique      |
-| picture        | string        |                       |
+| profilePic     | string        |                       |
 | hashedPassword | string.binary | not null              |
 
-## Tasks
+## Task
 
 | Column name    | Data Type     | Details               |
 |----------------|---------------|-----------------------|
@@ -24,6 +24,7 @@
 | description    | text          | not null              |
 | price          | int           | not null              |
 | category       | string        | not null              |
+| pictures       | string        |                       |
 
 ## Appointments
 
