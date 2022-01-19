@@ -1,16 +1,16 @@
 ## User
 
-| Column name    | Data Type     | Details               |
+| Column Name    | Data Type     | Details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 | username       | string        | not null, unique      |
-| firstName      | string        | not null              |
-| lastName       | string        | not null              |
+| first_name     | string        | not null              |
+| last_name      | string        | not null              |
 | email          | string        | not null, unique      |
-| profilePic     | string        |                       |
-| hashedPassword | string.binary | not null              |
+| profile_pic    | string        |                       |
+| hashed_password| string.binary | not null             |
 
 ## Task
 
@@ -19,7 +19,7 @@
 | id             | int           | not null, primary key |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
-| userId         | int           | not null, foreign key |
+| user_id        | int           | not null, foreign key |
 | name           | string        | not null              |
 | description    | text          | not null              |
 | price          | int           | not null              |
@@ -33,8 +33,8 @@
 | id             | int           | not null, primary key |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
-| userId         | int           | not null, foreign key |
-| taskId         | int           | not null, foreign key |
+| user_id        | int           | not null, foreign key |
+| task_id        | int           | not null, foreign key |
 | date           | datetime      | not null              |
 | time           | datetime      | not null              |
 
@@ -45,6 +45,6 @@
 | id             | int           | not null, primary key |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
-| userId         | int           | not null, foreign key |
+| user_id        | int           | not null, foreign key |
 | rating         | int           | not null              |
 | comment        | text          | not null              |
