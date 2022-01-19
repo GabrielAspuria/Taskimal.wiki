@@ -2,13 +2,13 @@
 ### Sign Up
 * Any user may sign up and make a profile. Username and email must be unique
 * All areas must be filled excluding the profile picture which will default to the favicon if none is given
-  * [] If a user is not logged in, a sign-up button will be present in the navbar which a user can click and fill out the form
+  * [ ] If a user is not logged in, a sign-up button will be present in the navbar which a user can click and fill out the form
   to create an account. 
-  * [] If the user fills out any section that requires a unique value with a present value, an error message will pop up saying
+  * [ ] If the user fills out any section that requires a unique value with a present value, an error message will pop up saying
   that the username or email is already in use.
-  * [] An error will pop up if the passwords do not match.
-  * [] A profile picture is not required but a field for it will be present for a user to add on sign up
-  * [] User will be redirected to the homepage after sign up is completed.
+  * [ ] An error will pop up if the passwords do not match.
+  * [ ] A profile picture is not required but a field for it will be present for a user to add on sign up
+  * [ ] User will be redirected to the homepage after sign up is completed.
 ### Log In
 * Any user can log in as long as they give all the correct credentials
   * [] A log in button in the navbar will be present only if a user is not currently logged in. 
