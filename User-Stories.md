@@ -1,3 +1,12 @@
+# User
+### Sign Up
+* Any user may sign up and make a profile. Username and email must be unique
+* All areas must be filled excluding the profile picture which will default to the favicon if none is given
+### Log In
+* Any user can log in as long as they give all the correct credentials
+### Log Out
+* Any logged in user can log out and keep their appointments, tasks, comments/ratings safe from being edited
+
 # Tasks
 ### View Tasks
 * Any user can view tasks created by users
