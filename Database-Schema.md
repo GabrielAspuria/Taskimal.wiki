@@ -6,8 +6,8 @@
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 | username       | string        | not null, unique      |
-| first_name     | string        | not null              |
-| last_name      | string        | not null              |
+| firstname     | string        | not null              |
+| lastname      | string        | not null              |
 | email          | string        | not null, unique      |
 | profile_pic    | string        |                       |
 | hashed_password| string.binary | not null              |
