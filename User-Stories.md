@@ -46,10 +46,6 @@
 ### View Appointments
 * A logged in user may go to their appointments page and see tasks they have scheduled
   * [] A logged in user may click the appointments button in the navbar and see all the tasks they've booked
-### Update Appointments
-* A logged in user may update tasks they scheduled ONLY if it is NOT within 24 hours.
-  * [] A logged in user may click the appointments button in the navbar and edit any task they've booked as 
-  long as the appointment isn't within 24 hours.
 ### Cancel Appointments
 * A logged in user may cancel tasks they scheduled ONLY if it is NOT within 24 hours. Cancellation fee will be 
 charged if cancellation is within 24 hours of scheduled date/time.
