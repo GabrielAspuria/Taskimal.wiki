@@ -20,6 +20,7 @@
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 | user_id        | int           | not null, foreign key |
+| category       | strin         | not null              |
 | name           | string        | not null              |
 | description    | text          | not null              |
 | price          | int           | not null              |
