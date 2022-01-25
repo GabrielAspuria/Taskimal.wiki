@@ -25,7 +25,7 @@
 | description    | text          | not null              |
 | price          | int           | not null              |
 | category       | string        | not null              |
-| pictures       | string        |                       |
+| pictures       | string        | not null              |
 
 ## Appointments
 
