@@ -27,12 +27,12 @@
   * [] A logged in user can see all the tasks they've made for people to book on their profile page
 ### Create Tasks
 * A logged in user can create a task for people to request
-  * [] A logged in user may go to their profile and click a create task button which will bring up a form
-  that they will fill out a form for a task which includes the description, price, which category it falls
-  under and optional pictures.
+  * [] A logged in user may go to a given category and fill out a form for a task which includes the description, price,
+       name, and a picture related to the task. Clicking submit will create the task and assign it's category depending on 
+       which category the user went into to create the task.
 ### Update Tasks
 * A logged in user can update the cost and description of a task they are offering
-  * [] A logged in user can go to their profile and click an edit task button to make changes to the description,
+  * [] A logged in user can go to their profile and click on a task they made and go to the task page to make changes to the description,
   price, category, or add pictures to a task they previously made.
 ### Delete Tasks
 * A logged in user may delete a task that they no longer would like to offer
