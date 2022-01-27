@@ -36,7 +36,8 @@
   price, category, or add pictures to a task they previously made.
 ### Delete Tasks
 * A logged in user may delete a task that they no longer would like to offer
-  * [] A logged in user can go to their profile and click the delete task button on any task they've made.
+  * [] A logged in user can go to their profile and click a task they've made which will direct them to the task page where they can click
+  the delete button which will ask if they are sure and upon submitting, it will delete the task.
 
 # Appointments
 ### Book Appointment
@@ -47,10 +48,9 @@
 * A logged in user may go to their appointments page and see tasks they have scheduled
   * [] A logged in user may click the appointments button in the navbar and see all the tasks they've booked
 ### Cancel Appointments
-* A logged in user may cancel tasks they scheduled ONLY if it is NOT within 24 hours. Cancellation fee will be 
-charged if cancellation is within 24 hours of scheduled date/time.
-  * [] A logged in user may click the appointments button in the navbar and delete any task they've booked as 
-  long as the appointment isn't within 24 hours. A cancellation fee popup will show if the user decides to  cancel anyway
+* A logged in user may cancel tasks they booked.
+  * [] A logged in user may click the appointments button in the navbar and press the cancel button on any task they've booked 
+  to cancel the appointment.
 
 # Ratings/Comments
 ### Create ratings/comments
