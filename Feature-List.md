@@ -12,7 +12,7 @@ a task
   * Can cancel the appointment
 
 # 3. Rating/Comments on a user
-* Logged in users may leave a rating/comment on a user's profile for their experience with them
+* Logged in users may leave a rating/comment on a task that details the experience they had.
   * User may update their own rating/comment
   * User may delete their rating/comment
 
