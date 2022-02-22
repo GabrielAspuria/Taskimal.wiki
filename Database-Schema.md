@@ -39,7 +39,7 @@
 | date           | datetime      | not null              |
 | time           | datetime      | not null              |
 
-## Ratings
+## Reviews
 
 | Column name    | Data Type     | Details               |
 |----------------|---------------|-----------------------|
