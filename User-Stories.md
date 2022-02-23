@@ -51,8 +51,7 @@
 * A logged in user may cancel tasks they booked.
   * [] A logged in user may click the appointments button in the navbar and press the cancel button on any task they've booked 
   to cancel the appointment.
-### Update Appointments
-* Appointments will NOT be allowed to be edited as they might be made with the same date/time as another person's appointment so appointments will only be allowed to be made and deleted.
+* Appointments made are final and can NOT be edited. You will only be able to cancel an appointment if you have made one.
 
 # Ratings/Comments
 ### Create ratings/comments
